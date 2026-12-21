@@ -1,10 +1,10 @@
-# 🤖 DIO Agent
+# 🤖 Agente de IA - Dudu
 
-> Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
+> Seu mentor com Inteligência Artificial para aprender mais e melhor 
 
-O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
+O **Agente de IA - Dudu** é um agente de IA que acompanha você na sua jornada de estudos e ajuda você a estudar, praticar e planejar a sua carreira.
 
-Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
+
 
 ---
 
