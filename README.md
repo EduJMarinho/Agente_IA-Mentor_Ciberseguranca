@@ -22,7 +22,7 @@ Esses e outros termos estão no [Glossário](docs/glossary.md).
 
 ### 1️⃣ Instale um harness
 
-Recomendamos o **Google Antigravity**, que tem limites de uso generosos para quem está começando. Mas qualquer harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
+Utilizei o Hermes, que tem limites de uso generosos para quem está começando. Mas qualquer Harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
 
 | Harness | Documentação oficial |
 |---------|----------------------|
@@ -107,20 +107,20 @@ Quero escolher meu próximo passo na Carreira AI Builder.
 
 ## 🔄 Mantenha o DIO Agent atualizado
 
-O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
+O Agente evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
 
 ---
 
 ## 🗂️ Estrutura do repositório
 
 ```
-dio-agent/
+agent/
 ├── README.md                Este guia
 ├── AGENTS.md                Definição do agente (lida pelo harness)
 ├── CLAUDE.md                Atalho para o Claude Code
 ├── agent/
 │   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
+│   └── knowledge/           O que o agente sabe 
 ├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
 └── docs/
     ├── glossary.md          Glossário de termos
@@ -131,7 +131,8 @@ dio-agent/
 
 
 ## 💬 Sobre este projeto
+Parte do aprendizado do Bootcamp -  Santander - Cibersegurança do Zero a prática
 
 O Agente de IA - Dudu foi criado para acompanhar você nos Bootcamps e Formações na área de Cibersegurança. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
-Eduardo José Marinho 🚀
+Autor - Eduardo José Marinho 🚀
